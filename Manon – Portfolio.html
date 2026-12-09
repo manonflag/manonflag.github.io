@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manon – Portfolio</title>
+  <style>
+    :root {
+      --nuit: #12121a;
+      --carte: #1c1c28;
+      --texte: #ecebf2;
+      --doux: #a9a7b8;
+      --accent: #ff7a59;
+      --accent2: #3ec9c1;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: var(--nuit);
+      color: var(--texte);
+      line-height: 1.6;
+    }
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; justify-content: center; flex-wrap: wrap; gap: 22px;
+      padding: 14px 20px;
+      background: rgba(18,18,26,0.92);
+      border-bottom: 1px solid #2a2a3a;
+      font-size: 0.9em;
+    }
+    nav a { color: var(--doux); text-decoration: none; }
+    nav a:hover { color: var(--accent); }
+    header {
+      min-height: 80vh;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      text-align: center; padding: 60px 20px;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(255,122,89,0.25), transparent 45%),
+        radial-gradient(circle at 80% 70%, rgba(62,201,193,0.22), transparent 45%),
+        var(--nuit);
+    }
+    header h1 { font-size: clamp(3em, 10vw, 6em); margin: 0; letter-spacing: -2px; }
+    header .sous-titre { font-size: 1.2em; color: var(--doux); margin: 10px 0 30px; }
+    .tags { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    .tag {
+      border: 1px solid var(--accent); color: var(--accent);
+      padding: 6px 14px; border-radius: 20px; font-size: 0.85em;
+    }
+    section { max-width: 860px; margin: 0 auto; padding: 70px 22px 20px; }
+    h2 { font-size: 1.8em; margin: 0 0 25px; }
+    h2 span { color: var(--accent); }
+    .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .carte {
+      background: var(--carte); border-radius: 14px; padding: 22px;
+      border: 1px solid #2a2a3a;
+    }
+    .carte h3 { margin: 0 0 6px; font-size: 1.1em; }
+    .carte .meta { color: var(--accent2); font-size: 0.85em; margin-bottom: 10px; }
+    .carte p { margin: 0; color: var(--doux); font-size: 0.95em; }
+    .a-completer { color: #ffd166; font-style: italic; }
+    .frise { border-left: 2px solid var(--accent); padding-left: 22px; }
+    .etape { margin-bottom: 26px; position: relative; }
+    .etape::before {
+      content: ""; position: absolute; left: -29px; top: 6px;
+      width: 12px; height: 12px; border-radius: 50%; background: var(--accent);
+    }
+    .etape h3 { margin: 0; font-size: 1.05em; }
+    .etape p { margin: 4px 0 0; color: var(--doux); }
+    .projet {
+      background: linear-gradient(135deg, rgba(255,122,89,0.15), rgba(62,201,193,0.15));
+      border-radius: 16px; padding: 30px; border: 1px solid #2a2a3a;
+    }
+    .projet p { margin: 0 0 12px; }
+    .contact { text-align: center; padding-bottom: 60px; }
+    .bouton {
+      display: inline-block; margin: 8px; padding: 12px 26px; border-radius: 30px;
+      background: var(--accent); color: var(--nuit); font-weight: bold; text-decoration: none;
+    }
+    .bouton.secondaire { background: transparent; color: var(--texte); border: 1px solid var(--doux); }
+    footer { text-align: center; color: #555; padding: 30px; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#apropos">À propos</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#experiences">Expériences</a>
+    <a href="#musique">Musique</a>
+    <a href="#projet">Projet</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Manon</h1>
+    <p class="sous-titre">Étudiante en Économie-Gestion · Future pro de l'événementiel musical</p>
+    <div class="tags">
+      <span class="tag">Événementiel</span>
+      <span class="tag">Musique techno</span>
+      <span class="tag">DJing</span>
+      <span class="tag">Gestion</span>
+      <span class="tag">Voyages</span>
+    </div>
+  </header>
+
+  <section id="apropos">
+    <h2>À <span>propos</span></h2>
+    <p>
+      Née à Paris, j'ai grandi à Aix-en-Provence et je vis aujourd'hui à Lille, où je suis en deuxième année
+      du programme ESDHEM à SKEMA Business School. J'ai toujours aimé l'économie, et je veux mettre
+      ces compétences au service de ma vraie passion : la musique et les événements.
+    </p>
+    <p>
+      Mon objectif : créer des lieux et des soirées où les gens se retrouvent autour de la musique,
+      de la scène techno aux événements en bord de mer.
+    </p>
+  </section>
+
+  <section id="parcours">
+    <h2>Mon <span>parcours</span></h2>
+    <div class="frise">
+      <div class="etape">
+        <h3>Programme ESDHEM – SKEMA Business School, Lille</h3>
+        <p>Licence Économie-Gestion, actuellement en L2. Préparation aux concours d'admission sur titre (AST).</p>
+      </div>
+      <div class="etape">
+        <h3>Licence Droit / Science politique – Université Catholique</h3>
+        <p>Une première expérience qui m'a aidée à comprendre ce qui me motive vraiment, et à me réorienter vers l'économie et la gestion.</p>
+      </div>
+      <div class="etape">
+        <h3>Lycée Lacordaire, Marseille</h3>
+        <p>Baccalauréat, en internat. L'économie était ma matière forte.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiences">
+    <h2>Mes <span>expériences</span></h2>
+    <div class="grille">
+      <div class="carte">
+        <h3>Sofipaca</h3>
+        <div class="meta">Stage · <span class="a-completer">[année]</span></div>
+        <p class="a-completer">[Décris tes missions en 1-2 phrases]</p>
+      </div>
+      <div class="carte">
+        <h3>Aroma-Zone</h3>
+        <div class="meta">Stage · <span class="a-completer">[année]</span></div>
+        <p class="a-completer">[Décris tes missions en 1-2 phrases]</p>
+      </div>
+      <div class="carte">
+        <h3>Carte d'Artiste</h3>
+        <div class="meta">Stage · <span class="a-completer">[année]</span></div>
+        <p class="a-completer">[Décris tes missions en 1-2 phrases]</p>
+      </div>
+      <div class="carte">
+        <h3>BDS – Bureau des Sports</h3>
+        <div class="meta">Trésorière</div>
+        <p>Gestion du budget de l'association et suivi des dépenses liées aux événements sportifs.</p>
+      </div>
+      <div class="carte">
+        <h3>Association HEBE</h3>
+        <div class="meta">Lycée · Membre</div>
+        <p>Organisation d'événements sportifs et de soirées : ma première expérience de l'événementiel.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="musique">
+    <h2>La <span>musique</span></h2>
+    <div class="grille">
+      <div class="carte">
+        <h3>Formation musicale</h3>
+        <p>5 ans de piano et 3 ans de chant : une base solide en rythme, en oreille et en harmonie.</p>
+      </div>
+      <div class="carte">
+        <h3>Production &amp; mixage</h3>
+        <p>J'ai appris la production et le mixage auprès d'un DJ expérimenté, et je continue à progresser.</p>
+      </div>
+      <div class="carte">
+        <h3>Culture techno</h3>
+        <p>Une passion transmise en famille, que j'explore en profondeur : artistes, labels, soirées et scène électronique.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projet">
+    <h2>Mon <span>projet</span></h2>
+    <div class="projet">
+      <p>
+        <strong>Devenir DJ et créer mon propre lieu.</strong> Je rêve d'ouvrir un bar de plage et lieu d'événements
+        sur l'île grecque où je passe mes étés, puis de développer le concept dans le sud de la France et ailleurs.
+      </p>
+      <p>
+        Ma formation en économie et gestion me donne les outils pour monter ce projet sérieusement :
+        budget, business plan, marketing et organisation d'événements.
+      </p>
+      <p style="margin:0;">
+        J'ai aussi beaucoup voyagé (États-Unis, Europe, Asie, Afrique), et j'aimerais un jour partir en mission humanitaire.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Me <span>contacter</span></h2>
+    <p>Une idée, un événement, un stage ? Écris-moi.</p>
+    <a class="bouton" href="mailto:ton.email@exemple.com">M'envoyer un email</a>
+    <a class="bouton secondaire" href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+  </section>
+
+  <footer>© 2026 Manon · Portfolio réalisé avec GitHub Pages</footer>
+
+</body>
+</html>
